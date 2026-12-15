@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Prepare site folder
-        run: mkdir site && cp index_1.html style_1.css site/
+        run: mkdir site && cp index.html style.css site/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
